@@ -1,0 +1,14 @@
+Constant,Symbol,Value,Unit,Description
+Avogadro's Number,N_A,6.02214076e23,mol⁻¹,Number of particles in one mole
+Gas Constant,R,8.314,J/(mol·K),Universal gas constant
+Gas Constant (L·atm),R,0.08206,L·atm/(mol·K),Gas constant in atmosphere units
+Planck's Constant,h,6.62607015e-34,J·s,Quantum of electromagnetic action
+Speed of Light,c,2.99792458e8,m/s,Speed of light in vacuum
+Elementary Charge,e,1.602176634e-19,C,Charge of a proton
+Boltzmann Constant,k_B,1.380649e-23,J/K,Relates energy to temperature
+Atomic Mass Unit,u,1.66053906660e-27,kg,One twelfth the mass of carbon-12
+Faraday Constant,F,96485.33212,C/mol,Charge per mole of electrons
+Standard Temperature,STP_T,273.15,K,Standard temperature (0°C)
+Standard Pressure,STP_P,101325,Pa,Standard pressure (1 atm)
+Standard Pressure (atm),STP_P,1.0,atm,Standard pressure
+Molar Volume at STP,V_m,22.414,L/mol,Volume of 1 mole of ideal gas at STP
